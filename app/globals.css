@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: "Avenir Next", "Segoe UI", sans-serif;
+  background:
+    radial-gradient(circle at 10% 10%, rgba(49, 198, 183, 0.25), transparent 42%),
+    radial-gradient(circle at 85% 15%, rgba(247, 181, 0, 0.22), transparent 40%),
+    linear-gradient(170deg, #08090f 0%, #0d111b 45%, #05070c 100%);
+  color: #e9eef9;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::selection {
+  background: rgba(49, 198, 183, 0.35);
+}
+
+.world-card {
+  @apply rounded-2xl border border-white/10 bg-white/5 backdrop-blur-sm;
+}
+
+.world-muted {
+  @apply text-soft;
+}
+
+.world-button {
+  @apply inline-flex items-center justify-center rounded-xl border border-accent/50 bg-accent/15 px-4 py-2 text-sm font-semibold text-accent transition hover:bg-accent/25 disabled:cursor-not-allowed disabled:opacity-40;
+}
+
+.world-button-primary {
+  @apply inline-flex items-center justify-center rounded-xl bg-accent px-4 py-2 text-sm font-semibold text-ink transition hover:bg-accent/90 disabled:cursor-not-allowed disabled:bg-accent/40;
+}
+
+.world-input,
+.world-select {
+  @apply w-full rounded-lg border border-white/10 bg-black/25 px-3 py-2 text-sm text-white outline-none transition focus:border-accent/60 focus:ring-2 focus:ring-accent/20;
+}
+
+.map-wrap .maplibregl-canvas {
+  border-radius: 1rem;
+}
+
+.map-wrap .maplibregl-ctrl-bottom-right,
+.map-wrap .maplibregl-ctrl-bottom-left {
+  display: none;
+}
